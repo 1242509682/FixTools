@@ -8,20 +8,12 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="TShock" Version="6.2.1" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Reference Include="TerrariaServer">
-      <HintPath>using\TerrariaServer.dll</HintPath>
-    </Reference>
-    <Reference Include="TShockAPI">
-      <HintPath>using\TShockAPI.dll</HintPath>
-    </Reference>
-  </ItemGroup>
-
-  <ItemGroup>
     <Folder Include="using\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OTAPI.Upcoming" Version="3.3.18" />
+    <PackageReference Include="TShock" Version="6.2.1" />
   </ItemGroup>
 
 </Project>

@@ -48,7 +48,7 @@ internal class Configuration
     public int MinVotePlayers { get; set; } = 2;
 
     [JsonProperty("导出存档的版本号", Order = -96)]
-    public int GameVersion { get; set; } = 326;
+    public int GameVersion { get; set; } = 329;
     [JsonProperty("版本号对照参考表", Order = -95)]
     public HashSet<string> Example { get; set; } = [];
 
@@ -141,6 +141,9 @@ internal class Configuration
         Example =
         [
             "最新版  : -1",
+            "1.4.6.2 : 329",
+            "1.4.6.1 : 328",
+            "1.4.6.0 : 327",
             "1.4.5.8 : 326",
             "1.4.5.7 : 325",
             "1.4.5.6 : 319",
